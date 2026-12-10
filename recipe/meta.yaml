@@ -1,5 +1,5 @@
 {% set name = "mammos-parser" %}
-{% set version = "0.1.0" %}
+{% set version = "0.2.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/mammos_parser-{{ version }}.tar.gz
-  sha256: d6cf9882898f241eb4c8f4d52d4c219179868b56c4fc4e30306705e59bdda94e
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_parser-{{ version }}.tar.gz
+  sha256: 877c55e4abb5db38e6fbf35db864cba2ab1fc562dba14afa82a9b3ba31cc28e4
 
 build:
   entry_points:
